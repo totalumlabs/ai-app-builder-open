@@ -163,6 +163,12 @@ This is a standard Next.js app with no platform lock-in. It runs wherever Next.j
 
 Import the repo, set `TOTALUM_VCAAS_API_KEY` under **Environment Variables**, and deploy.
 
+### Appdonia, one click
+
+[![Deploy on Appdonia](https://appdonia.com/images/badges/deploy-on-appdonia.svg)](https://appdonia.com/self-host/ai-app-builder)
+
+Deploy it on your own server with Appdonia.
+
 ### Any Node.js host (VM, Docker, Railway, Render, Fly.io…)
 
 ```bash
